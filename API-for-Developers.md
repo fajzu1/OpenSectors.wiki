@@ -22,8 +22,8 @@ You can use it to listen for events, synchronize data, and extend the project wi
 ```xml
 <dependency>
   <groupId>net.lightcode</groupId>
-  <artifactId>opensectors</artifactId>
-  <version>1.0</version>
+  <artifactId>sectors-project</artifactId>
+  <version>1.0-SNAPSHOT</version>
   <scope>provided</scope>
 </dependency>
 ```
